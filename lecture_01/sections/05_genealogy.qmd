@@ -1,5 +1,5 @@
 <!--
-Module 05 · History II: a short genealogy of ABM   [OPTIONAL · ~9 min]
+Module 05 · History II: a short genealogy of ABM   [OPTIONAL]
 Extends the ABMind 2025 lecture-03 history (Ising → Sakoda/Schelling → Sugarscape)
 with computing/ALife, tools and LLM agents. Self-contained (recaps Ising in one line).
 -->

@@ -1,10 +1,10 @@
 <!--
-Module 07 · From problem to model: workflow and ODD   [CORE · ~6 min]
+Module 07 · From problem to model: workflow and ODD   [CORE]
 Source: py4abm Ch.2 §The ABM Workflow (sec-workflow), §ODD Protocol (sec-odd)
 Self-contained: the high-street case is introduced in one line in case 06b was skipped.
 -->
 
-## From problem to model {.section-slide}
+## From problem to model {.section-slide agenda=": workflow and ODD"}
 
 ## The ABM workflow is a loop
 

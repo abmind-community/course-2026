@@ -1,9 +1,9 @@
 <!--
-Module 06 · Thinking in ABM: four elements      [CORE · ~11 min]
+Module 06 · Thinking in ABM: four elements      [CORE]
 Source: py4abm Ch.2 §The Four Core Elements of ABM (sec-four-elements)
 -->
 
-## Thinking in ABM {.section-slide}
+## Thinking in ABM {.section-slide agenda=": agent, environment, rules, emergence"}
 
 ## Every ABM has four elements
 
@@ -84,9 +84,9 @@ Box 2.1 in the book. The language of "decision" is metaphorical for trees or hou
 Quick question: in a traffic model, are the traffic lights agents? (Only if they adapt, for example smart lights that respond to queues.)
 :::
 
-## Environment: a causal force
+## Environment: a causal force {.nostretch}
 
-![](img/fig-environments.png){width="95%" fig-alt="Five environment types: grid, continuous, network, GIS, no space"}
+![](img/fig-environments.png){width="90%" fig-alt="Five environment types: grid, continuous, network, GIS, no space"}
 
 | Grid | Continuous | Network | GIS | No space (well-mixed) |
 |---|---|---|---|---|

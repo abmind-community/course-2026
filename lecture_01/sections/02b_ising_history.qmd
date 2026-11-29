@@ -1,5 +1,5 @@
 <!--
-Module 02b · History I: the Ising model     [OPTIONAL · ~6 min]
+Module 02b · History I: the Ising model     [OPTIONAL]
 Source: condensed from ABMind 2025 lecture 03 (Zhengzi Zhou), "From Ising Model to Schelling Model"
 Self-contained: re-introduces the lattice idea; can also be reused in a later lecture.
 -->

@@ -1,5 +1,5 @@
 <!--
-Module 99 · References                           [CORE · 0 min]
+Module 99 · References                           [CORE]
 Bibliography entries for every citation used in the included modules are placed here.
 -->
 

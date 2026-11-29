@@ -1,9 +1,9 @@
 <!--
-Module 08 · Wrap-up                              [CORE · ~4 min]
+Module 08 · Wrap-up                              [CORE]
 Source: py4abm Ch.1 summary, Ch.2 summary
 -->
 
-## Wrap-up {.section-slide}
+## Wrap-up {.section-slide agenda=": takeaways and what comes next"}
 
 ## Five things to take home
 

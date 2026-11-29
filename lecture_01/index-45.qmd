@@ -1,24 +1,28 @@
 ---
-# Preset: SHORT, ~47 min. Shared metadata: _metadata.yml. Modules and minutes: README.md.
-# To make another length: copy this file, delete include lines, set agenda flags.
+# Preset: ~48 min, no games (py4abm Ch. 1-2 + Ising history). Shared metadata: _metadata.yml; module minutes: README.md.
+# To make another length: copy this file and delete include lines (the agenda follows).
 format:
   revealjs:
     output-file: index-45.html
-agenda:
-  why: false
-  genealogy: false
-  workflow: false
 ---
 
 {{< include sections/00_title.qmd >}}
 
-{{< include sections/01_game_schelling.qmd >}}
+{{< include sections/01a_schelling_problem.qmd >}}
+
+{{< include sections/01c_schelling_emergence.qmd >}}
+
+{{< include sections/02_why_math_struggles.qmd >}}
+
+{{< include sections/02b_ising_history.qmd >}}
 
 {{< include sections/03_four_hallmarks.qmd >}}
 
 {{< include sections/04_when_to_use.qmd >}}
 
 {{< include sections/06_four_elements.qmd >}}
+
+{{< include sections/07_workflow_odd.qmd >}}
 
 {{< include sections/08_wrapup.qmd >}}
 

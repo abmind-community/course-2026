@@ -1,5 +1,5 @@
 <!--
-Module 04 · When (not) to use ABM          [CORE · ~8 min]
+Module 04 · When (not) to use ABM          [CORE]
 Source: py4abm Ch.1 §Capability Boundaries, §Five Canonical Problem Types, §Role of ABM
 -->
 

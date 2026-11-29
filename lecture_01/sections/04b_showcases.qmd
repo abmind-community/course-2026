@@ -1,5 +1,5 @@
 <!--
-Module 04b · Research showcases            [OPTIONAL · ~4 min]
+Module 04b · Research showcases            [OPTIONAL]
 Source: 2024 and 2025 decks (figures taken from the original papers; cite on slide)
 -->
 

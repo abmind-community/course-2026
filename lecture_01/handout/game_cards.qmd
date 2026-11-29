@@ -7,7 +7,7 @@ format:
     page-layout: article
 ---
 
-## Game 1: Be a Schelling agent (module 01, ~8 min of play)
+## Game 1: Be a Schelling agent (module 01b, ~8 min of play)
 
 **Goal:** students feel emergence before they see it. Mild local preferences produce strong segregation that nobody planned.
 

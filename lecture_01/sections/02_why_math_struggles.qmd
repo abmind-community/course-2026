@@ -1,10 +1,10 @@
 <!--
-Module 02 · Why mathematics struggles     [CORE · ~7 min]
+Module 02 · Why mathematics struggles     [CORE]
 Source: py4abm Ch.1 §Why Mathematics Struggles Here, §What ABM Does Instead
 Defines: agent; generative explanation ("grow it")
 -->
 
-## Why equations struggle {.section-slide}
+## Why equations struggle {.section-slide agenda=", and what ABM does instead"}
 
 ## Simple rules, hard mathematics
 

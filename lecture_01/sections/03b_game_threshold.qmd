@@ -1,5 +1,5 @@
 <!--
-Module 03b · Game 2: threshold cascade       [OPTIONAL · ~6 min]
+Module 03b · Game 2: threshold cascade       [OPTIONAL]
 Source: Granovetter (1978) threshold model of collective behaviour; illustrates
         feedback + heterogeneity (py4abm Ch.1 §Feedback). Self-contained.
 Materials: numbered cards 0, 1, 2, ..., N-1 (one per student), plus a

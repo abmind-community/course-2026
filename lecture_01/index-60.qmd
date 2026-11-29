@@ -1,18 +1,22 @@
 ---
-# Preset: CORE, ~60 min. Shared metadata: _metadata.yml. Modules and minutes: README.md.
-# To make another length: copy this file, delete include lines, set agenda flags.
+# Preset: ~56 min, core + Game 1 + Ising history. Shared metadata: _metadata.yml; module minutes: README.md.
+# To make another length: copy this file and delete include lines (the agenda follows).
 format:
   revealjs:
     output-file: index-60.html
-agenda:
-  genealogy: false
 ---
 
 {{< include sections/00_title.qmd >}}
 
-{{< include sections/01_game_schelling.qmd >}}
+{{< include sections/01a_schelling_problem.qmd >}}
+
+{{< include sections/01b_game_schelling.qmd >}}
+
+{{< include sections/01c_schelling_emergence.qmd >}}
 
 {{< include sections/02_why_math_struggles.qmd >}}
+
+{{< include sections/02b_ising_history.qmd >}}
 
 {{< include sections/03_four_hallmarks.qmd >}}
 

@@ -1,62 +1,10 @@
 <!--
-Module 01 · Hook: "Be a Schelling agent"   [CORE · ~12 min]
+Module 01c · Simulation and emergence             [CORE]
 Source: py4abm Ch.1 §Opening (sec-opening)
 Defines: emergence (used by every later module)
-Materials: two colours of paper (orange / teal), ~1 card per student;
-           keep ~20% of seats empty. See handout/game_cards.qmd.
-Fallback (online / fixed lecture hall): Parable of the Polygons, https://ncase.me/polygons/
 -->
 
-## A city no one designed {.section-slide}
-
-## Game 1: Be a Schelling agent
-
-::: {.game}
-1. Take a card: **orange** or **teal**. Sit anywhere, leaving some seats empty.
-2. Look at your **neighbours**: the occupied seats around you (front, back, sides, diagonals).
-3. **Your only rule:** *if fewer than 1 in 3 of your neighbours share your colour, move to an empty seat.*
-4. We play in rounds of 30 seconds, until nobody wants to move.
-:::
-
-::: {.ask}
-Nobody here asks for a single-colour neighbourhood. Being a local minority is fine.
-:::
-
-::: {.notes}
-Hand out cards before this slide, roughly half and half. Ask people to sit in a mixed way at first.
-
-Emphasise how *mild* the rule is: you are happy even if two thirds of your neighbours are different from you.
-
-Run 3–4 rounds. Ask "unhappy" people to stand up first, then move simultaneously. Stop after about 6 minutes, even if not fully settled.
-
-Fallback when people cannot move (lecture hall or online): open Parable of the Polygons (ncase.me/polygons) and drag the shapes together with the class.
-:::
-
-## What happened?
-
-::: {.ask}
-Did anyone *want* to live in a single-colour block?
-:::
-
-. . .
-
-::: {.lead}
-Look around the room.
-:::
-
-::: {.incremental}
-- Each preference was mild, well below a majority.
-- Each move was local: you only looked at your own neighbours.
-- Yet the room sorted itself into blocks.
-:::
-
-::: {.notes}
-Let students describe the pattern before you name it. Common observations: clusters by colour, people at the boundaries keep moving, the empty seats end up along the boundaries.
-
-Ask: "Who planned this?" Nobody did.
-:::
-
-## The same rule on a computer
+## Let it run
 
 ![](img/schelling.gif){.r-stretch fig-alt="Animated Schelling segregation forming from a random mix"}
 
@@ -65,7 +13,7 @@ Starting from a random mix, unhappy residents relocate step by step until the ci
 :::
 
 ::: {.notes}
-This is the Schelling model [Schelling 1971]. It is the same rule you just played: two groups, a grid, a 30% threshold, unhappy residents move to an empty cell.
+This is the Schelling model [Schelling 1971]: two groups, a grid, a 30% threshold, unhappy residents move to an empty cell. (If you ran the game: it is exactly the rule you just played.)
 
 A computer can run hundreds of rounds in a second, so we can see where the process ends.
 :::

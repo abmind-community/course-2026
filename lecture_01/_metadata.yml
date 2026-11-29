@@ -4,8 +4,3 @@ subtitle: "ABMind 2026 · Lecture 01 · From micro-rules to macro-patterns"
 author: "Shuang Song"
 date: today
 lang: en
-# Agenda lines toggled by sections/00_title.qmd; presets switch off what they omit.
-agenda:
-  why: true
-  genealogy: true
-  workflow: true

@@ -1,0 +1,30 @@
+<!--
+Module 01a · A deceptively simple problem      [CORE]
+Source: py4abm Ch.1 §Opening (sec-opening): "We begin with an experiment rather than a theory."
+Followed by 01b (game, optional) or directly by 01c (simulation + emergence).
+-->
+
+## A city no one designed {.section-slide agenda=": a simple model, a surprising pattern"}
+
+## A deceptively simple problem
+
+A grid city with two groups of residents, orange and teal. Each person has a single, modest requirement:
+
+::: {.lead}
+*"At least 30% of my neighbours should be like me."*
+:::
+
+- Nobody objects to a mixed neighbourhood; nobody demands segregation.
+- Everyone who is unhappy relocates, again and again.
+
+::: {.ask}
+What will the city become?
+:::
+
+::: {.notes}
+The book opens with an experiment rather than a theory.
+
+Ask the room to predict before showing anything: (a) it stays mixed, (b) it becomes a little clustered, (c) it splits into large single-colour blocks. A show of hands takes 30 seconds and makes the result land harder.
+
+If the game (module 01b) follows, say: "Let's not guess. Let's be the residents."
+:::

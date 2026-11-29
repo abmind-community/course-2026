@@ -15,6 +15,7 @@ citations-hover: true
 
 filters:
   - filters/section-slide.lua
+  - filters/agenda.lua
 
 format:
   revealjs:
