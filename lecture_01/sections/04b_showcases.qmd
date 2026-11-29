@@ -1,0 +1,68 @@
+<!--
+Module 04b · Research showcases            [OPTIONAL · ~4 min]
+Source: 2024 and 2025 decks (figures taken from the original papers; cite on slide)
+-->
+
+## Showcase: the rise and fall of the Anasazi
+
+:::: {.columns}
+::: {.column width="50%"}
+![](img/longhouse-valley-a.png){height="500px" fig-alt="Simulated vs historical settlement locations in Long House Valley"}
+:::
+::: {.column width="50%"}
+![](img/longhouse-valley-b.png){height="500px" fig-alt="Simulated vs historical number of households, 800-1350 AD"}
+:::
+::::
+
+- Household agents farm a reconstructed landscape (Long House Valley, Arizona, AD 800–1350).
+- The model reproduces the **boom-and-bust** of population and the shifts in settlement.
+- Climate alone does not explain the final departure around 1300 [@axtell2002population].
+
+::: {.notes}
+Artificial Anasazi is a classic of mechanism exploration and pattern matching.
+
+Left: simulated (left map) vs historical (right map) settlements. Right: red is the historical household count, black is the simulated one.
+
+The model shows the valley could still have supported a smaller population after 1300. So environment alone does not explain the departure, which points to social factors.
+:::
+
+## Showcase: where violence is likely
+
+:::: {.columns}
+::: {.column width="55%"}
+![](img/lim2007-map.jpg){width="100%" fig-alt="Former Yugoslavia: census map, simulated populations, predicted conflict"}
+:::
+::: {.column width="45%"}
+- Census data → spatial representation → simulated mixing and separation.
+- Prediction: violence is likely at boundaries between groups at a **particular patch size**: neither well mixed nor well separated.
+- Predicted hotspots agree well with reported conflict sites in former Yugoslavia and India [@lim2007global].
+:::
+::::
+
+::: {.notes}
+This is Schelling-style pattern formation turned into a prediction. The model uses census data to detect the scale at which groups form patches, and predicts conflict where patch sizes are in a critical range.
+
+Yellow dots in panel D are reported sites of major fights and massacres.
+:::
+
+## Showcase: from agents to equations, and back
+
+:::: {.columns}
+::: {.column width="35%"}
+![](img/seara2025.jpeg){height="800px" fig-alt="Sociohydrodynamics workflow: census data, neural network test, equations, comparison"}
+:::
+::: {.column width="65%"}
+- Smooth US Census segregation data into fields, like a fluid.
+- Check with a neural network that the dynamics are **predictable and local**.
+- Build "sociohydrodynamic" equations from Schelling-like micromotives.
+- Solve them from 1980 → compare with 2020 census [@seara2025sociohydrodynamics].
+
+::: {.lead}
+Schelling's 1971 checkerboard is still a live research frontier.
+:::
+:::
+::::
+
+::: {.notes}
+A 2025 PNAS paper. It shows the partnership between methods from module 4: agent-level micromotives, data-driven checks with machine learning, and continuum equations that can be fitted to census data.
+:::

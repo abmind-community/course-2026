@@ -1,0 +1,147 @@
+<!--
+Module 01 · Hook: "Be a Schelling agent"   [CORE · ~12 min]
+Source: py4abm Ch.1 §Opening (sec-opening)
+Defines: emergence (used by every later module)
+Materials: two colours of paper (orange / teal), ~1 card per student;
+           keep ~20% of seats empty. See handout/game_cards.qmd.
+Fallback (online / fixed lecture hall): Parable of the Polygons, https://ncase.me/polygons/
+-->
+
+## A city no one designed {.section-slide}
+
+## Game 1: Be a Schelling agent
+
+::: {.game}
+1. Take a card: **orange** or **teal**. Sit anywhere, leaving some seats empty.
+2. Look at your **neighbours**: the occupied seats around you (front, back, sides, diagonals).
+3. **Your only rule:** *if fewer than 1 in 3 of your neighbours share your colour, move to an empty seat.*
+4. We play in rounds of 30 seconds, until nobody wants to move.
+:::
+
+::: {.ask}
+Nobody here asks for a single-colour neighbourhood. Being a local minority is fine.
+:::
+
+::: {.notes}
+Hand out cards before this slide, roughly half and half. Ask people to sit in a mixed way at first.
+
+Emphasise how *mild* the rule is: you are happy even if two thirds of your neighbours are different from you.
+
+Run 3–4 rounds. Ask "unhappy" people to stand up first, then move simultaneously. Stop after about 6 minutes, even if not fully settled.
+
+Fallback when people cannot move (lecture hall or online): open Parable of the Polygons (ncase.me/polygons) and drag the shapes together with the class.
+:::
+
+## What happened?
+
+::: {.ask}
+Did anyone *want* to live in a single-colour block?
+:::
+
+. . .
+
+::: {.lead}
+Look around the room.
+:::
+
+::: {.incremental}
+- Each preference was mild, well below a majority.
+- Each move was local: you only looked at your own neighbours.
+- Yet the room sorted itself into blocks.
+:::
+
+::: {.notes}
+Let students describe the pattern before you name it. Common observations: clusters by colour, people at the boundaries keep moving, the empty seats end up along the boundaries.
+
+Ask: "Who planned this?" Nobody did.
+:::
+
+## The same rule on a computer
+
+![](img/schelling.gif){.r-stretch fig-alt="Animated Schelling segregation forming from a random mix"}
+
+::: {.source}
+Starting from a random mix, unhappy residents relocate step by step until the city sorts itself into single-colour blocks.
+:::
+
+::: {.notes}
+This is the Schelling model [Schelling 1971]. It is the same rule you just played: two groups, a grid, a 30% threshold, unhappy residents move to an empty cell.
+
+A computer can run hundreds of rounds in a second, so we can see where the process ends.
+:::
+
+## Mild preferences, strong segregation
+
+![](img/fig-schelling.png){width="85%" fig-alt="Three grids: random start, stable state at 30% threshold, stable state at 50% threshold"}
+
+::: {.incremental}
+- At a **30%** threshold, the share of like neighbours climbs from about **50%** to about **75%**.
+- At **50%**, the boundaries get even sharper.
+- *No one demanded total segregation.*
+:::
+
+::: {.source}
+Figure: py4abm Ch.1, after @schelling1971dynamic
+:::
+
+::: {.notes}
+Read the three panels left to right. The share of same-colour neighbours is shown under each panel.
+
+Key point: the *outcome* (about three quarters of neighbours the same colour) is much more extreme than the *preference* (at least one third the same colour).
+:::
+
+## This gap has a name: emergence
+
+::: {.definition}
+[Emergence]{.term}
+A macro-level pattern that arises from interactions among individuals, is written into no individual's rule, and is hard to deduce from those rules without simulating them.
+:::
+
+. . .
+
+:::: {.columns}
+::: {.column width="50%"}
+**What each person asked for**
+
+"At least 1 in 3 of my neighbours like me."
+:::
+::: {.column width="50%"}
+**What the city became**
+
+Large single-colour blocks.
+:::
+::::
+
+::: {.notes}
+This is the book's definition, word for word. It has three parts:
+
+1. It is a macro-level pattern that comes from interactions.
+2. It is not written into any rule. No rule says "form blocks".
+3. It is hard to deduce without running the model.
+
+We will come back to all three parts. Keep this definition in mind for the whole lecture.
+:::
+
+## Not just a toy
+
+:::: {.columns}
+::: {.column width="45%"}
+![](img/segregation-chicago.jpg){height="740px" fig-alt="Dot map of racial and ethnic self-identification in Chicago, 2000"}
+
+::: {.source}
+Chicago, US Census 2000, one dot = 25 people. Map: Bill Rankin, radicalcartography.net
+:::
+:::
+::: {.column width="55%"}
+- Real cities show sharp residential boundaries.
+- Explicit discrimination and policy (for example, redlining) are part of the story.
+- Schelling's question: **are strong preferences or explicit rules *necessary*?**
+- His answer: no. Mild preferences are already **sufficient** to produce strong segregation.
+:::
+::::
+
+::: {.notes}
+Be careful here: Schelling does not say that real segregation is *caused* by mild preferences. Historical laws and practices such as redlining clearly mattered.
+
+What the model shows is a **sufficient mechanism**: even without them, mild preferences can produce strong segregation. It removes the assumption that segregation must mean strong prejudice. We return to this idea ("mechanism exploration") in module 4.
+:::

@@ -1,0 +1,25 @@
+---
+# Preset: SHORT, ~47 min. Shared metadata: _metadata.yml. Modules and minutes: README.md.
+# To make another length: copy this file, delete include lines, set agenda flags.
+format:
+  revealjs:
+    output-file: index-45.html
+agenda:
+  why: false
+  genealogy: false
+  workflow: false
+---
+
+{{< include sections/00_title.qmd >}}
+
+{{< include sections/01_game_schelling.qmd >}}
+
+{{< include sections/03_four_hallmarks.qmd >}}
+
+{{< include sections/04_when_to_use.qmd >}}
+
+{{< include sections/06_four_elements.qmd >}}
+
+{{< include sections/08_wrapup.qmd >}}
+
+{{< include sections/99_references.qmd >}}

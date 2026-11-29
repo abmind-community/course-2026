@@ -1,0 +1,151 @@
+<!--
+Module 06 · Thinking in ABM: four elements      [CORE · ~11 min]
+Source: py4abm Ch.2 §The Four Core Elements of ABM (sec-four-elements)
+-->
+
+## Thinking in ABM {.section-slide}
+
+## Every ABM has four elements
+
+:::: {.columns}
+::: {.column width="25%"}
+### Agent
+*Who is acting?*
+:::
+::: {.column width="25%"}
+### Environment
+*Where does the action take place?*
+:::
+::: {.column width="25%"}
+### Rules
+*How do agents act and interact?*
+:::
+::: {.column width="25%"}
+### Emergence
+*What surprises await?*
+:::
+::::
+
+::: {.lead}
+The first three are what you **design**; the fourth is what you **observe**.
+:::
+
+::: {.notes}
+Before you model, learn to think in modelling mode. With these four elements you can sketch an ABM on paper, before touching a keyboard.
+
+Once you have them, you will start seeing agents, environments, rules and emergent patterns everywhere: traffic, food webs, organisations, markets.
+:::
+
+## Agent: who is acting?
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.definition}
+[Agent]{.term}
+The smallest unit in the model that makes its own decisions: an entity with **autonomous decision-making capability**. It perceives its local environment, processes that information according to its internal rules, and takes action.
+:::
+
+Schelling: **state** = colour, location; **rule** = move if < 30% alike; **perception** = 8 neighbours; **goal** = enough like neighbours.
+:::
+::: {.column width="50%"}
+![](img/fig-agent-dimensions.png){width="100%" fig-alt="Agent defined by state, behavioural rules, perception range, goals"}
+:::
+::::
+
+::: {.notes}
+Four dimensions:
+
+- State: the attributes that describe the agent at a given moment.
+- Behavioural rules: how it decides. They must be explicit: written down, inspectable, reproducible.
+- Perception range: what it can see. An agent that cannot see a vacancy cannot move to it.
+- Goals: what it pursues. Not every agent needs one: a sheep in a predator-prey model just eats grass when it finds it. Choosing goal-directed vs rule-directed agents is itself a modelling decision.
+:::
+
+## Agents are not necessarily human
+
+:::: {.columns}
+::: {.column width="50%"}
+- 🐑 animals, plants, cells
+- 🏦 firms, banks, nations
+- 🌲 a tree that "decides" whether to catch fire
+- 🟩 a land parcel that turns from farm to city
+:::
+::: {.column width="50%"}
+::: {.lead}
+Not "Is it alive?"
+:::
+but **"Do its individual differences and autonomous decisions matter for the system's behaviour?"**
+:::
+::::
+
+::: {.notes}
+Box 2.1 in the book. The language of "decision" is metaphorical for trees or houses, but the modelling logic is identical.
+
+Quick question: in a traffic model, are the traffic lights agents? (Only if they adapt, for example smart lights that respond to queues.)
+:::
+
+## Environment: a causal force
+
+![](img/fig-environments.png){width="95%" fig-alt="Five environment types: grid, continuous, network, GIS, no space"}
+
+| Grid | Continuous | Network | GIS | No space (well-mixed) |
+|---|---|---|---|---|
+| Schelling, Game of Life, fire | Boids, traffic | virus on a network, Covasim | land use, GeoSchelling | Axelrod tournament |
+
+: {.compact}
+
+::: {.notes}
+The environment determines who can interact with whom, what resources are available, and how structure constrains behaviour.
+
+In Schelling, the grid *creates* neighbourhoods, and neighbourhoods are what segregate. In a well-mixed world, the segregation dynamics would not occur.
+
+Choosing an environment is a scientific decision: it fixes who can meet whom.
+
+Three design questions: Is interaction constrained by space or network? Does the environment change over time (grass regrows, resources deplete)? What are the boundary conditions (periodic, reflective, open)?
+:::
+
+## Rules encode your causal theory
+
+:::: {.columns}
+::: {.column width="55%"}
+**Individual behaviour**: *"If fewer than 30% of my neighbours are like me, relocate."*
+
+**Interaction**: *"If I contact an infected agent, I become infected with probability $\beta$."*
+
+**Environment**: *"Grass regrows every 5 steps after being eaten."*
+:::
+::: {.column width="45%"}
+![](img/fig-rule-pyramid.png){width="100%" fig-alt="Pyramid of rule justifications: theory, data, expert knowledge, assumptions plus sensitivity analysis"}
+:::
+::::
+
+::: {.lead}
+Where does each rule come from? Tell your reader: **transparency**.
+:::
+
+::: {.notes}
+Same agents, same environment, different rules: entirely different patterns. Your hypothesis about how the world works lives in the rules.
+
+Four kinds of justification, from firmest to most provisional: theoretical derivation, empirical data fitting, expert knowledge, reasonable assumptions plus sensitivity analysis.
+
+Most ABMs mix several. The ordering is a convention; Edmonds & Moss argue for starting descriptive and evidence-rich (KIDS) rather than simplest-first (KISS) [@edmonds2005kiss]. Either way, be transparent.
+:::
+
+## Emergence: you can't set it, only grow it
+
+- **There is no macro-level parameter to adjust.** You change micro rules and run again.
+- Before calling a pattern emergent, rule out two impostors:
+  1. a **coding error**
+  2. a rule that **imposes the pattern directly**
+- Measure it: Gini coefficient · segregation index · Moran's I · time to equilibrium · heavy tails
+- Match it: reproduce **several** observed patterns at once [@grimm2005pattern]
+
+::: {.lead}
+Decide *before* running which patterns you will look for, and how you will measure them.
+:::
+
+::: {.notes}
+Emergence is both ABM's main strength and its main practical difficulty. It is also what separates ABM from microsimulation: in microsimulation individuals do not affect each other, so the macro result is just an aggregation.
+
+This indirectness makes ABMs harder to debug and calibrate than equation-based models.
+:::

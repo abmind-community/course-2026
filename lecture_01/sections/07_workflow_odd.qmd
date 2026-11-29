@@ -1,0 +1,92 @@
+<!--
+Module 07 · From problem to model: workflow and ODD   [CORE · ~6 min]
+Source: py4abm Ch.2 §The ABM Workflow (sec-workflow), §ODD Protocol (sec-odd)
+Self-contained: the high-street case is introduced in one line in case 06b was skipped.
+-->
+
+## From problem to model {.section-slide}
+
+## The ABM workflow is a loop
+
+:::: {.columns}
+::: {.column width="55%"}
+![](img/fig-workflow-cycle.png){width="100%" fig-alt="Seven-stage ABM workflow loop"}
+:::
+::: {.column width="45%"}
+1. Problem definition: *"Model a city"* ✗ · *"Is there a tipping point in high-street decline?"* ✓
+2. **Conceptual model**: the most important step
+3. ODD description
+4. Implementation (Mesa, next week)
+5. Verification · calibration · validation
+6. Analysis
+7. Communication
+:::
+::::
+
+::: {.notes}
+The sharper your question, the more powerful your model.
+
+Stage 2 is the most important: a clear conceptual model can be discussed and criticised on paper; a vague one becomes an undebuggable mess in code.
+
+Iteration is normal. During analysis you may find a missing agent type, so go back to stage 2.
+:::
+
+## Three checks, three questions
+
+| Check | Question |
+|---|---|
+| **Verification** | Does the code implement the conceptual model you described? |
+| **Calibration** | Are the model's inputs set to defensible values? |
+| **Validation** | Is this the right model of the real system? |
+
+: {.compact}
+
+::: {.lead}
+Not three steps in a row: each guards a different link, and you return to all three whenever the model changes.
+:::
+
+::: {.notes}
+Parameters with a measurable counterpart in the world should be set from evidence. Only the rest are estimated by matching output to data, and data used that way cannot then serve for validation.
+
+We go deeper in the verification and validation chapter of the book (Ch. 5).
+:::
+
+## ODD: describe a model so others can rebuild it
+
+| # | ODD element | High-street example (in brief) |
+|---|---|---|
+| 1 | **Purpose and patterns** | Is there an irreversible tipping point? Test: vacancy far from transit, diverging streets |
+| 2 | **Entities, state variables, scales** | consumers, shops, landlords, grid cells; 1 step = 1 week, 520 steps |
+| 3 | **Process overview and scheduling** | weekly: consumers shop; monthly: shops settle → landlords adjust rent → re-letting |
+| 4 | **Design concepts** | emergence, adaptation, interaction, stochasticity |
+| 5 | **Initialisation** | 1,000 consumers, 100 shops, 50 landlords; 10% online |
+| 6 | **Input data** | none in the baseline |
+| 7 | **Submodels** | in-person probability = *f*(distance, price gap, experience, peers, open shops) … |
+
+: {.compact}
+
+::: {.source}
+**O**verview, **D**esign concepts, **D**etails [@grimm2006standard; @grimm2010odd; @grimm2020odd]. Example: an illustrative high-street decline model from py4abm Ch.2.
+:::
+
+::: {.notes}
+"Agents make decisions based on their local environment": a sentence like this in a paper leaves you unable to reproduce anything. ODD fixes that.
+
+Value at three levels: for readers (you know where to find each piece), for modellers (a thinking checklist), and for the community (reproducibility).
+
+When human decisions are central, use the ODD+D extension [@muller2013describing].
+:::
+
+## Fill in the ODD before you code
+
+::: {.lead}
+If you cannot answer one of the seven elements, your conceptual model is not yet clear enough.
+:::
+
+- An hour or two is enough for a first pass.
+- Better to find the gap on paper than after 500 lines of code.
+- ODD is a **living document**: update it as the model changes.
+
+::: {.notes}
+This is the habit we want you to build from day one. The homework uses an "ODD-lite".
+:::

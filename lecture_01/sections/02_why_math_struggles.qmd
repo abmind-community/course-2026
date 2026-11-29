@@ -1,0 +1,128 @@
+<!--
+Module 02 · Why mathematics struggles     [CORE · ~7 min]
+Source: py4abm Ch.1 §Why Mathematics Struggles Here, §What ABM Does Instead
+Defines: agent; generative explanation ("grow it")
+-->
+
+## Why equations struggle {.section-slide}
+
+## Simple rules, hard mathematics
+
+One threshold, a regular grid, two kinds of resident. Surely we can solve it?
+
+::: {.timeline}
+::: {.tl-item .social}
+[1971]{.tl-year}
+Schelling works it through by hand, with coins on a checkerboard [@schelling1971dynamic]
+:::
+::: {.tl-item}
+[1990s–2000s]{.tl-year}
+Economists analyse versions **with random noise added**, which makes them tractable [@young2001individual; @zhang2004residential]
+:::
+::: {.tl-item .physics}
+[2008–09]{.tl-year}
+Physicists recast it as a phase transition; a Schelling-like variant is solved exactly [@dallasta2008statistical; @grauwin2009competition]
+:::
+::: {.tl-item}
+[2012]{.tl-year}
+First rigorous analysis of the noise-free model, but only on a **1-D ring** [@brandt2012analysis]
+:::
+::: {.tl-item}
+[2014]{.tl-year}
+In some regimes, *more* intolerance gives *less* segregation [@barmpalias2014digital]
+:::
+::: {.tl-item}
+[2016–17]{.tl-year}
+First rigorous results on **2-D and 3-D grids**, for special tolerance values [@barmpalias2016unperturbed; @immorlica2017exponential]
+:::
+:::
+
+::: {.notes}
+It took about four decades to get rigorous results for the noise-free model, and they still cover only particular versions: a ring, specific tolerance values.
+
+Some of these proofs overturned what earlier approximations suggested. For example, Brandt et al. proved that on a ring the final state is nearly integrated, and Barmpalias et al. found that more intolerance can give less segregation.
+:::
+
+## The problem *type* does not fit the tool
+
+::: {.lead}
+Mathematics did not fail here. It succeeded slowly, and only for special cases.
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+**Equations excel at systems that are**
+
+- continuous
+- homogeneous
+- decomposable
+:::
+::: {.column width="50%"}
+**Here individuals are**
+
+- discrete
+- heterogeneous
+- entangled through local interactions
+:::
+::::
+
+. . .
+
+Each variation we care about (a third group, unequal thresholds, prices) needs a **new proof**. A simulation needs only a **changed rule**.
+
+::: {.notes}
+This is the key argument of chapter 1. The point is not that maths is bad. The point is that the tool does not match the problem type.
+
+A question for the class: if you wanted to add a third group, or income, how long would the proof take? In a simulation it is one line of code.
+:::
+
+## What ABM does instead: grow it
+
+:::: {.columns}
+::: {.column width="55%"}
+Schelling did not solve equations. He let each resident follow a simple rule and watched what the whole city did.
+
+::: {.definition}
+[Agent]{.term}
+Each such decision-making individual is what we call an **agent**, the basic actor in this kind of model.
+:::
+
+> *"If you didn't grow it, you didn't explain it."*
+> Joshua Epstein [-@epstein2006generative]
+:::
+::: {.column width="45%"}
+![](img/fig-schelling.png){width="100%" fig-alt="Schelling stable states"}
+
+**Agent-based modelling (ABM):** grow the large-scale pattern from the small-scale rules each agent follows, then study the pattern that results.
+:::
+::::
+
+::: {.notes}
+This is the core logic of ABM, and the one sentence to remember from today: we *grow* macro patterns from micro rules.
+
+Epstein calls this a **generative explanation**: to explain a pattern, show that it can be grown from plausible individual rules.
+:::
+
+## A third way of doing science
+
+:::: {.columns}
+::: {.column width="45%"}
+![](img/jim-gray-4th-paradigm.png){width="100%" fig-alt="Jim Gray's four paradigms of science"}
+
+::: {.source}
+After Jim Gray's four paradigms [@hey2009fourth]
+:::
+:::
+::: {.column width="55%"}
+- **Experiment**: often impossible, unethical or unrepeatable for societies
+- **Theory**: hits a wall with heterogeneity and local interaction
+- **Simulation** (ABM is here): a laboratory for *what if* questions
+- **Data**: gives patterns and correlations, not mechanisms
+:::
+::::
+
+::: {.notes}
+Jim Gray described four paradigms of science: empirical, theoretical, computational, and data-intensive.
+
+ABM belongs to the computational paradigm. It complements the others: data can feed an ABM's inputs, and theory can check its limiting cases. We will see this partnership again in module 4.
+:::

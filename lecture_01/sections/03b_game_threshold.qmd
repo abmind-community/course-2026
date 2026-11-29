@@ -1,0 +1,62 @@
+<!--
+Module 03b · Game 2: threshold cascade       [OPTIONAL · ~6 min]
+Source: Granovetter (1978) threshold model of collective behaviour; illustrates
+        feedback + heterogeneity (py4abm Ch.1 §Feedback). Self-contained.
+Materials: numbered cards 0, 1, 2, ..., N-1 (one per student), plus a
+           spare card "2" for round 2. See handout/game_cards.qmd.
+Included right after module 03 (it reuses the fig-tipping figure).
+-->
+
+## Game 2: Stand up if enough others do
+
+::: {.game}
+1. Your card shows a **secret number**: your threshold.
+2. **Rule:** stand up as soon as **at least that many people** are already standing. Once up, stay up.
+3. Watch the room; don't talk.
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+**Round 1:** thresholds are 0, 1, 2, 3, …
+
+[What happens?]{.ask}
+:::
+::: {.column width="50%"}
+**Round 2:** the "1" becomes a "2". *One card changed.*
+
+[What happens now?]{.ask .fragment}
+:::
+::::
+
+::: {.notes}
+Prepare cards numbered 0 to N-1 for N students; shuffle and hand out face down.
+
+Round 1: the person with 0 stands, which triggers 1, which triggers 2, and so on. Everyone ends up standing: a full cascade.
+
+Round 2: collect the "1" card and give that student a "2". Now only the "0" stands, and the cascade stops at one person.
+
+This is Granovetter's (1978) riot example: two crowds that are almost identical on average produce opposite collective outcomes.
+:::
+
+## Same crowd, opposite outcome
+
+:::: {.columns}
+::: {.column width="50%"}
+- Average threshold barely changed.
+- One person's threshold changed, and the **whole cascade** disappeared [@granovetter1978threshold].
+- This is feedback (each person who stands lowers the bar for the next) plus heterogeneity (the *distribution* matters, not the mean).
+:::
+::: {.column width="50%"}
+![](img/fig-tipping.png){width="100%" fig-alt="Tipping point diagram"}
+:::
+::::
+
+::: {.lead}
+You cannot infer the crowd's behaviour from its "average member".
+:::
+
+::: {.notes}
+Link back to the bank run: depositors with different thresholds; each withdrawal lowers the bar for the next one.
+
+Ask: if you were a journalist who saw only round 2, you might say "this crowd is calm and moderate". In round 1 you would say "this crowd is radical". The difference is one person.
+:::

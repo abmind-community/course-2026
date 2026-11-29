@@ -1,0 +1,80 @@
+<!--
+Module 02b · History I: the Ising model     [OPTIONAL · ~6 min]
+Source: condensed from ABMind 2025 lecture 03 (Zhengzi Zhou), "From Ising Model to Schelling Model"
+Self-contained: re-introduces the lattice idea; can also be reused in a later lecture.
+-->
+
+## Physics hit the same wall first
+
+:::: {.columns}
+::: {.column width="45%"}
+![](img/ising-lattice.svg){width="100%" fig-alt="2D Ising model: spins up or down on a square lattice"}
+:::
+::: {.column width="55%"}
+**The Ising model** (Lenz 1920, Ising 1925)
+
+- Particles sit on a **lattice**; each spin is **up or down**.
+- Each spin only "feels" its **nearest neighbours**: aligning with them lowers the energy.
+- Heat makes spins flip at random.
+- Question: as temperature rises, does the magnet suddenly lose its order (a **phase transition**)?
+:::
+::::
+
+::: {.notes}
+This is the physics ancestor of the Schelling model. Think of a fridge magnet: heat it past the Curie point and it suddenly stops being magnetic. Can a lattice of very simple spins, each only interacting with its neighbours, explain that sudden change?
+
+The rule is local, the spins are identical, and there are only two states. It is even simpler than Schelling.
+:::
+
+## Eighty years of exact solutions
+
+::: {.timeline}
+::: {.tl-item .physics}
+[1925]{.tl-year}
+Ising solves **1-D**: no phase transition, and wrongly guesses the same for higher dimensions [@ising1925beitrag]
+:::
+::: {.tl-item .physics}
+[1944]{.tl-year}
+Onsager solves **2-D** exactly: a sharp transition at $k T_c/J = 2/\ln(1+\sqrt{2}) \approx 2.269$ [@onsager1944crystal]
+:::
+::: {.tl-item .physics}
+[1952]{.tl-year}
+C. N. Yang computes the spontaneous magnetisation exactly, which he later called the longest calculation of his career [@yang1952spontaneous; @yang1983selected]
+:::
+::: {.tl-item .physics}
+[2015 / 2022]{.tl-year}
+**3-D** still has no exact solution. Duminil-Copin and colleagues prove the transition is continuous [@aizenman2015random]; Fields Medal 2022
+:::
+:::
+
+![](img/cn-yang.jpg){height="380px" fig-alt="First page of Yang 1952, Physical Review"}
+
+::: {.notes}
+Even this minimal model took decades of the best mathematical physics. 2-D needed Onsager's tour de force; 3-D is still open as an exact problem, and proving properties of its transition earned a Fields Medal in 2022.
+
+Yang's 1952 paper is shown here. In the commentary of his Selected Papers he describes it as the longest calculation of his career.
+
+The lesson for us: if a lattice of identical spins is this hard, a city of heterogeneous people who learn and move is far beyond closed-form solution.
+:::
+
+## From spins to people
+
+| Ising model | Schelling model |
+|---|---|
+| lattice of sites | city grid |
+| spin up / down | group orange / teal |
+| aligns with neighbours to lower energy | moves to raise neighbourhood satisfaction |
+| temperature: random flips | tolerance and random moves |
+| phase transition | tipping into segregation |
+
+: {.compact}
+
+::: {.lead}
+Same structure: local rules on a lattice, then a sudden collective pattern.
+:::
+
+::: {.notes}
+The structural analogy is why physicists could recast Schelling as a phase transition (the 2008–09 work from the previous module).
+
+But people differ, learn, and follow goals, and that is where physics-style analysis runs out and agents take over. Simulation (Monte Carlo methods) was already how physicists explored the Ising model. ABM extends that approach to heterogeneous, adaptive individuals.
+:::

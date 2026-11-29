@@ -1,0 +1,77 @@
+<!--
+Module 06b · Pair exercise: high-street decline   [OPTIONAL · ~6 min]
+Source: py4abm Ch.2 §Examining a Real Problem with ABM Thinking (sec-case-study)
+Module 07 refers to the high street as its ODD example; if this module is
+dropped, 07 introduces the case in one line.
+-->
+
+## Exercise: why are high streets dying?
+
+:::: {.columns}
+::: {.column width="55%"}
+"E-commerce is killing the high street." True, but **incomplete**: centres facing the same online competition fared very differently [@wrigley2011resilience; @singleton2016measuring].
+
+::: {.game .exercise}
+**With your neighbour, 4 minutes:**
+
+1. **Agents**: who is acting? What makes them different?
+2. **Environment**: where does it happen?
+3. **Rules**: how do they decide and interact?
+4. **Emergence**: what patterns might you expect?
+:::
+:::
+::: {.column width="45%"}
+::: {.ask}
+What makes one street recover and another die? Is there a **tipping point**?
+:::
+:::
+::::
+
+::: {.notes}
+Give 4 minutes, then collect a few answers on the chalkboard (press C).
+
+Regression can show that vacancy correlates with distance to transit. It cannot by itself show how consumer choices, shop closures and landlord decisions feed back on each other over time.
+:::
+
+## One possible decomposition
+
+:::: {.columns}
+::: {.column width="50%"}
+| Agent | Key state | Heterogeneity |
+|---|---|---|
+| **Consumers** | income, home, online propensity, experience value | preferences, location |
+| **Shops** | location, rent, profit, open/closed | financial resilience |
+| **Landlords** | rents, vacancy tolerance | quick vs slow to cut rent |
+
+: {.compact}
+
+**Rules**: weekly online vs in-person choice (distance, price gap, experience, peers, variety); monthly shop profit and closure; landlords adjust rent.
+:::
+::: {.column width="50%"}
+![](img/fig-highstreet-layout.png){width="100%" fig-alt="Grid map with commercial strip, residential zones, transit lines"}
+:::
+::::
+
+::: {.notes}
+Why three agent types and not just consumers? Because landlords and shops close a feedback loop: closures → less variety → more online shopping → less revenue → rent takes a larger share → more closures.
+
+The spatial design makes "improve public transit" a testable policy.
+:::
+
+## Anticipate emergence before you code
+
+![](img/fig-emergent-scenarios.png){width="85%" fig-alt="Sketches of death spiral, polarisation and tipping point"}
+
+**Death spiral** · **Polarisation** around transit stops · **Tipping point** with hysteresis
+
+::: {.lead}
+ABM thinking starts by constructing a world that can be experimented upon.
+:::
+
+::: {.notes}
+Expected patterns are your initial hypotheses, a benchmark for the model's output.
+
+Also note which patterns the rules *cannot* produce. Example: "aggressive rent cuts attract weaker tenants and accelerate decline". Nothing in these rules links rent to tenant type, so the model cannot answer that question until we add a rule.
+
+Policy experiments: rent subsidies vs better transit, adding cafés and community spaces, a minimum viable shop density, landlords coordinating rents.
+:::

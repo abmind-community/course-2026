@@ -1,0 +1,145 @@
+<!--
+Module 05 · History II: a short genealogy of ABM   [OPTIONAL · ~9 min]
+Extends the ABMind 2025 lecture-03 history (Ising → Sakoda/Schelling → Sugarscape)
+with computing/ALife, tools and LLM agents. Self-contained (recaps Ising in one line).
+-->
+
+## A short genealogy of ABM {.section-slide}
+
+## Three roots, one family
+
+:::: {.columns}
+::: {.column width="33%"}
+[Physics]{.lineage .physics}
+
+Lattices of interacting particles: the **Ising model** (1925). Simulation (Monte Carlo) when the maths gets too hard.
+:::
+::: {.column width="33%"}
+[Social science]{.lineage .social}
+
+Checkerboard models of people: **Sakoda** (1949), **Schelling** (1971). Micromotives → macrobehaviour.
+:::
+::: {.column width="33%"}
+[Computing and artificial life]{.lineage .computing}
+
+**Cellular automata** (von Neumann, Ulam), Game of Life, Boids. Life-like behaviour from simple programs.
+:::
+::::
+
+::: {.lead}
+ABM grew where these three met: computers cheap enough to simulate many interacting, heterogeneous individuals.
+:::
+
+::: {.notes}
+ABM has no single inventor. It came from three traditions that each discovered, independently, that simple local rules produce surprising collective patterns.
+:::
+
+## 1940s–1980s: the pioneers
+
+::: {.timeline}
+::: {.tl-item .computing}
+[1940s–50s]{.tl-year}
+von Neumann and Ulam: **cellular automata**, machines that copy themselves on a grid [@vonneumann1966theory]
+:::
+::: {.tl-item .social}
+[1949 / 1971]{.tl-year}
+**Sakoda**'s checkerboard model (PhD thesis, published 1971), long overlooked [@sakoda1971checkerboard; @hegselmann2017schelling]
+:::
+::: {.tl-item .computing}
+[1970]{.tl-year}
+Conway's **Game of Life** popularised by Martin Gardner [@gardner1970mathematical]
+:::
+::: {.tl-item .social}
+[1971 / 1978]{.tl-year}
+**Schelling**: *Dynamic models of segregation*; *Micromotives and Macrobehavior* [@schelling1971dynamic; @schelling1978micromotives]
+:::
+::: {.tl-item .social}
+[1978]{.tl-year}
+**Granovetter**: threshold models of collective behaviour [@granovetter1978threshold]
+:::
+::: {.tl-item .social}
+[1984]{.tl-year}
+**Axelrod**'s computer tournaments: Tit-for-Tat and the evolution of cooperation [@axelrod1984evolution]
+:::
+::: {.tl-item .computing}
+[1987]{.tl-year}
+**Reynolds**' Boids: flocking from three rules [@reynolds1987flocks]
+:::
+:::
+
+::: {.notes}
+A fun historical detail: James Sakoda developed a checkerboard model of social interaction in his 1949 dissertation, which grew out of his experience in Japanese-American internment camps. It was published in the same 1971 volume of the Journal of Mathematical Sociology as Schelling's paper, but remained little known. Hegselmann (2017) tells the full story.
+
+Schelling, as we said, worked with coins on a checkerboard: no computer needed.
+
+Axelrod's tournaments invited researchers to submit strategies as computer programs: an early "artificial society".
+:::
+
+## 1990s–today: from artificial societies to LLM agents
+
+::: {.timeline}
+::: {.tl-item .computing}
+[1990s]{.tl-year}
+**Santa Fe Institute**: complexity science; the El Farol bar problem [@arthur1994inductive]; Swarm toolkit
+:::
+::: {.tl-item .social}
+[1996]{.tl-year}
+**Sugarscape**: *Growing Artificial Societies* [@epstein1996growing]
+:::
+::: {.tl-item .computing}
+[1999]{.tl-year}
+**NetLogo** makes ABM accessible to students [@wilensky1999netlogo]
+:::
+::: {.tl-item .social}
+[2002]{.tl-year}
+**Artificial Anasazi**: an ABM confronted with archaeological data [@axtell2002population]
+:::
+::: {.tl-item}
+[2006 / 2020]{.tl-year}
+**ODD protocol**: a standard way to describe ABMs [@grimm2006standard; @grimm2020odd]
+:::
+::: {.tl-item .computing}
+[2015 / 2025]{.tl-year}
+**Mesa**: ABM in Python; Mesa 3 [@terhoeven2025mesa]
+:::
+::: {.tl-item .computing}
+[2023–]{.tl-year}
+**LLM-based agents**: generative agents with memory and language [@park2023generative]
+:::
+:::
+
+::: {.notes}
+The 1990s turned ABM into a field: the Santa Fe Institute, Sugarscape, dedicated toolkits.
+
+The 2000s brought data and standards: models confronted with real data (Anasazi), and the ODD protocol so that others can reproduce models.
+
+Today ABM is moving into Python's scientific ecosystem (Mesa, which this course uses) and towards agents whose decisions are powered by large language models. That frontier is covered in the last part of the book.
+:::
+
+## Where we come in: coupled human–natural systems
+
+:::: {.columns}
+::: {.column width="55%"}
+![](img/liu2007-chans.jpg){width="100%" fig-alt="Six coupled human and natural systems case studies worldwide"}
+
+::: {.source}
+Six coupled human–natural systems compared by @liu2007complexity
+:::
+:::
+::: {.column width="45%"}
+Human–environment systems show all four hallmarks at once:
+
+- heterogeneous households and institutions
+- local interactions in space and networks
+- feedbacks between people and ecosystems
+- thresholds, surprises, time lags
+
+**A natural home for ABM in geography and geoanthropology.**
+:::
+::::
+
+::: {.notes}
+Liu et al. (2007) compared six coupled human and natural systems, from Wolong panda reserve in China to the Kenyan highlands. They found the same complex features across all of them: nonlinear dynamics with thresholds, reciprocal feedback loops, time lags, resilience, heterogeneity and surprises.
+
+This is why many of us in geography, ecology and geoanthropology use ABM.
+:::
