@@ -48,6 +48,10 @@ BOOK_FILES = {
     "lecture_01/img/fig-rule-pyramid.png": "chapters/02_abm_elements_files/figure-html/fig-rule-pyramid-output-1.png",
     "lecture_01/img/fig-highstreet-layout.png": "chapters/02_abm_elements_files/figure-html/fig-highstreet-layout-output-1.png",
     "lecture_01/img/fig-emergent-scenarios.png": "chapters/02_abm_elements_files/figure-html/fig-emergent-scenarios-output-1.png",
+    # chapter 4 figures, used by the research-design deck (index-40-design-zh)
+    "lecture_01/img/fig-wealth-distribution.png": "chapters/images/04_3_FinalWealthDistribution.png",
+    "lecture_01/img/fig-virus-baseline.png": "chapters/images/04_3_Baseline Case.png",
+    "lecture_01/img/fig-virus-high-spread.png": "chapters/images/04_3_scenario_high_transmission.png",
 }
 
 COURSE2025_FILES = {

@@ -1,4 +1,4 @@
-## 今天的路线
+## 本讲内容
 
 <!--
 模块 d0 · 议程（研究设计讲，中文）        [核心]
@@ -18,13 +18,13 @@
 :::
 
 ::: {.source}
-内容基于《Python for Agent-Based Modeling》（py4abm）第 1 章 §Capability Boundaries、§The Role of ABM in Scientific Research 与第 2 章 §Rules、§Workflow、§ODD；案例来自 @song2026generational 与 @songunderreview（审稿中）。
+内容基于《Python for Agent-Based Modeling》（py4abm）第 1、2、4 章；案例来自 @song2026generational 与 @songunderreview（审稿中）。
 :::
 :::
 ::::
 
 ::: {.notes}
-上一讲回答的是“为什么需要 ABM”。今天换一个角度：假设你已经决定用 ABM，怎样把它设计成一项研究，而不只是一个能跑起来的程序？
+上一讲讨论的是为什么需要 ABM。本讲讨论在决定使用 ABM 之后，如何把它设计成一项研究。
 
-右边这条链就是今天的主线，每一节讲其中一环；后半段用我自己的两篇 ABM 论文，把整条链走两遍：一个启发式模型，一个仿真式模型。
+右侧列出了研究设计的五个环节，本讲各节依次讨论其中的一个或几个环节。前半部分用 py4abm 中的小例子说明每个概念，后半部分用两项已完成的研究（一个启发式模型，一个仿真式模型）把五个环节完整地走一遍。
 :::
