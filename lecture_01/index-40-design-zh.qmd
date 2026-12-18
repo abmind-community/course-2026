@@ -1,0 +1,34 @@
+---
+# Preset: "用 ABM 做研究设计" (~41 min, Chinese). New modules are sections/zh/d*_*.qmd;
+# module minutes are in README.md. The agenda follows the included section dividers.
+title: "用 ABM 做研究设计"
+subtitle: "ABMind 2026 · 从研究问题到模型设计"
+# `lang` stays en (from _metadata.yml) so references read "et al.": pandoc runs
+# citeproc after all filters, from the same `lang` that sets <html lang>.
+# The page language is therefore set by the header script below.
+format:
+  revealjs:
+    output-file: index-40-design-zh.html
+    include-in-header:
+      text: '<script>document.documentElement.lang = "zh-Hans";</script>'
+---
+
+{{< include sections/zh/d0_title.qmd >}}
+
+{{< include sections/zh/d1_opening.qmd >}}
+
+{{< include sections/zh/d2_question_method.qmd >}}
+
+{{< include sections/zh/d3_roles.qmd >}}
+
+{{< include sections/zh/d4_styles.qmd >}}
+
+{{< include sections/zh/d5_case_heuristic.qmd >}}
+
+{{< include sections/zh/d6_case_simulation.qmd >}}
+
+{{< include sections/zh/d7_compare_checklist.qmd >}}
+
+{{< include sections/zh/d8_wrapup.qmd >}}
+
+{{< include sections/zh/99_references.qmd >}}

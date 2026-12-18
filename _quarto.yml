@@ -11,6 +11,7 @@ bibliography:
   - references/01_why_abm.bib
   - references/02_abm_elements.bib
   - references/history.bib
+  - references/design.bib
 citations-hover: true
 
 filters:

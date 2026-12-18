@@ -1,0 +1,30 @@
+## 今天的路线
+
+<!--
+模块 d0 · 议程（研究设计讲，中文）        [核心]
+标题页来自 index-40-design-zh.qmd 的 front matter。
+议程列表由 filters/agenda.lua 根据实际包含的章节分隔页自动生成。
+-->
+
+:::: {.columns}
+::: {.column .agenda width="58%"}
+::: {#agenda}
+:::
+:::
+
+::: {.column width="42%"}
+::: {.lead}
+研究问题 → 方法选择 → 模型角色 → 模型风格 → 检验标准
+:::
+
+::: {.source}
+内容基于《Python for Agent-Based Modeling》（py4abm）第 1 章 §Capability Boundaries、§The Role of ABM in Scientific Research 与第 2 章 §Rules、§Workflow、§ODD；案例来自 @song2026generational 与 @songunderreview（审稿中）。
+:::
+:::
+::::
+
+::: {.notes}
+上一讲回答的是“为什么需要 ABM”。今天换一个角度：假设你已经决定用 ABM，怎样把它设计成一项研究，而不只是一个能跑起来的程序？
+
+右边这条链就是今天的主线，每一节讲其中一环；后半段用我自己的两篇 ABM 论文，把整条链走两遍：一个启发式模型，一个仿真式模型。
+:::
