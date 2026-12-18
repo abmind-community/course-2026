@@ -46,7 +46,7 @@ The research-design deck (`index-40-design-zh.qmd`) has its own Chinese modules 
 | `zh/d2_question_method` | 6 | method comparison, decision tree, when not to use ABM, self-check list, problem types, reviewer criticisms (condensed from `04`) |
 | `zh/d3_roles` | 6 | four roles of ABM in research, prediction types, what evidence each role needs |
 | `zh/d4_styles` | 5 | heuristic vs simulation models, rule-source pyramid, KISS vs KIDS |
-| `zh/d5_case_heuristic` | 6 | **Case A** (heuristic): generational amnesia in collective memory (Song et al. 2026, *Nat. Commun.*) |
+| `zh/d5_case_heuristic` | 7 | **Case A** (heuristic): generational amnesia in collective memory (Song et al. 2026, *Nat. Commun.*) |
 | `zh/d6_case_simulation` | 7 | **Case B** (simulation): water quotas in the Yellow River Basin (Song et al., under review) |
 | `zh/d7_compare_checklist` | 4 | side-by-side comparison, design checklist, ODD element 1 "purpose and patterns" |
 | `zh/d8_wrapup` | 2 | takeaways and homework (one-page research design) |
@@ -76,7 +76,11 @@ Speaker notes are on every slide (press `S`). The chalkboard is on `C`.
 - images from the 2025 course (`abmind-community/course-2025`, lecture 03)
 - selected paper figures extracted from the 2024 and 2025 PowerPoint decks
 
-`img/song2026-fig1.png` and `img/song2026-fig5.png` are cropped, unmodified, from the published PDF of Song et al. 2026 (*Nature Communications* 17:11327, CC BY 4.0); they are not produced by the sync script.
+Figures of the research-design deck are not produced by the sync script:
+
+- `img/song2026-fig5.png` is cropped, unmodified, from the published PDF of Song et al. 2026 (*Nature Communications* 17:11327, CC BY 4.0).
+- `img/song2026-sbs-h1h2.png` and `img/song2026-robustness.png` are cropped from the author's Stanford talk (2026-12-04) on that paper.
+- `img/wq-*.png` are cropped from the author's figure deck for the water-quota paper (R2, 2026-11-20); the paper is under review, and the slides say so.
 
 The copied files are committed, so the decks build without those sources.
 
