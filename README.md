@@ -82,7 +82,7 @@ The case-study figures of the research-design deck are not produced by the sync 
 
 - `img/song2026-fig5.png` is cropped, unmodified, from the published PDF of Song et al. 2026 (*Nature Communications* 17:11327, CC BY 4.0).
 - `img/song2026-sbs-h1h2.png` and `img/song2026-robustness.png` are cropped from the author's Stanford talk (2026-12-04) on that paper.
-- `img/wq-*.png` are cropped from the author's figure deck for the water-quota paper (R2, 2026-11-20); the paper is under review, and the slides say so.
+- `img/wq-r2-validation.png` (Fig. 2 a–c) and `img/wq-r2-results.png` (Fig. 3) are cropped or downscaled, unmodified, from the figures of the water-quota R2 manuscript (2026-11-23). `img/wq-framework.png` and `img/wq-flowchart-zh.png` come from the author's R2 slide deck (2026-11-20). The paper is under review, and the slides say so. All case-B numbers on the slides follow the R2 manuscript.
 
 The copied files are committed, so the decks build without those sources.
 
