@@ -4,7 +4,8 @@
 sustainability in China”，R2 手稿（2026-11-23），审稿中（Communications Sustainability）。
 - 所有数字按 R2 手稿（results.json, multirun/grid_prov_full_end2012）：模拟 1980–2012，
   每个情景 50 次重复；NSE 0.72 / 0.52 / 0.04（2003–2012）；生产力 +39.6%，输水效率 +6.1%，
-  地下水依赖 +21 个百分点（Strict +35.3），59 个地级机构中 49 个地下水依赖上升。
+  地下水依赖 +21 个百分点（Strict +35.3），59 个地级机构中 49 个地下水依赖上升；
+  模拟的地下水压力与 2005–2022 年观测地下水位趋势的 Spearman r = −0.58（59 个地市）。
 - img/wq-r2-validation.png（R2 Fig. 2 a–c）和 img/wq-r2-results.png（R2 Fig. 3）由 R2 手稿的图
   裁剪 / 缩小，内容未改。img/wq-framework.png、img/wq-flowchart-zh.png 来自作者的 R2 讲解幻灯片
   （water_quota_paints_fig1_r2_talhelm.pptx，2026-11-20，第 5、3 页）。
