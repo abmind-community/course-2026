@@ -1,0 +1,6 @@
+# Shared front matter for every deck in lecture_03 (index*.qmd).
+title: "Why Agent-Based Modelling?"
+subtitle: "ABMind 2026 · Lecture 03 · From micro-rules to macro-patterns"
+author: "Shuang Song"
+date: today
+lang: en

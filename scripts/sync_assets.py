@@ -35,41 +35,41 @@ MAX_EDGE = 1600  # px; slides are 1920x1080 and images never fill the full width
 BOOK_FILES = {
     "references/01_why_abm.bib": "references/01_why_abm.bib",
     "references/02_abm_elements.bib": "references/02_abm_elements.bib",
-    "lecture_01/img/schelling.gif": "images/schelling.gif",
-    "lecture_01/img/boids.gif": "images/boids.gif",
-    "lecture_01/img/fig-agent-dimensions.png": "images/fig-agent-dimensions.png",
-    "lecture_01/img/fig-workflow-cycle.png": "images/fig-workflow-cycle.png",
-    "lecture_01/img/fig-schelling.png": "chapters/01_why_abm_files/figure-html/fig-schelling-output-1.png",
-    "lecture_01/img/fig-avg-lie.png": "chapters/01_why_abm_files/figure-html/fig-avg-lie-output-1.png",
-    "lecture_01/img/fig-network-race.png": "chapters/01_why_abm_files/figure-html/fig-network-race-output-1.png",
-    "lecture_01/img/fig-tipping.png": "chapters/01_why_abm_files/figure-html/fig-tipping-output-1.png",
-    "lecture_01/img/fig-ode-vs-abm.png": "chapters/01_why_abm_files/figure-html/fig-ode-vs-abm-output-1.png",
-    "lecture_01/img/fig-environments.png": "chapters/02_abm_elements_files/figure-html/fig-environments-output-1.png",
-    "lecture_01/img/fig-rule-pyramid.png": "chapters/02_abm_elements_files/figure-html/fig-rule-pyramid-output-1.png",
-    "lecture_01/img/fig-highstreet-layout.png": "chapters/02_abm_elements_files/figure-html/fig-highstreet-layout-output-1.png",
-    "lecture_01/img/fig-emergent-scenarios.png": "chapters/02_abm_elements_files/figure-html/fig-emergent-scenarios-output-1.png",
+    "lecture_03/img/schelling.gif": "images/schelling.gif",
+    "lecture_03/img/boids.gif": "images/boids.gif",
+    "lecture_03/img/fig-agent-dimensions.png": "images/fig-agent-dimensions.png",
+    "lecture_03/img/fig-workflow-cycle.png": "images/fig-workflow-cycle.png",
+    "lecture_03/img/fig-schelling.png": "chapters/01_why_abm_files/figure-html/fig-schelling-output-1.png",
+    "lecture_03/img/fig-avg-lie.png": "chapters/01_why_abm_files/figure-html/fig-avg-lie-output-1.png",
+    "lecture_03/img/fig-network-race.png": "chapters/01_why_abm_files/figure-html/fig-network-race-output-1.png",
+    "lecture_03/img/fig-tipping.png": "chapters/01_why_abm_files/figure-html/fig-tipping-output-1.png",
+    "lecture_03/img/fig-ode-vs-abm.png": "chapters/01_why_abm_files/figure-html/fig-ode-vs-abm-output-1.png",
+    "lecture_03/img/fig-environments.png": "chapters/02_abm_elements_files/figure-html/fig-environments-output-1.png",
+    "lecture_03/img/fig-rule-pyramid.png": "chapters/02_abm_elements_files/figure-html/fig-rule-pyramid-output-1.png",
+    "lecture_03/img/fig-highstreet-layout.png": "chapters/02_abm_elements_files/figure-html/fig-highstreet-layout-output-1.png",
+    "lecture_03/img/fig-emergent-scenarios.png": "chapters/02_abm_elements_files/figure-html/fig-emergent-scenarios-output-1.png",
     # chapter 4 figures, used by the research-design deck (index-40-design-zh)
-    "lecture_01/img/fig-wealth-distribution.png": "chapters/images/04_3_FinalWealthDistribution.png",
-    "lecture_01/img/fig-virus-baseline.png": "chapters/images/04_3_Baseline Case.png",
-    "lecture_01/img/fig-virus-high-spread.png": "chapters/images/04_3_scenario_high_transmission.png",
+    "lecture_03/img/fig-wealth-distribution.png": "chapters/images/04_3_FinalWealthDistribution.png",
+    "lecture_03/img/fig-virus-baseline.png": "chapters/images/04_3_Baseline Case.png",
+    "lecture_03/img/fig-virus-high-spread.png": "chapters/images/04_3_scenario_high_transmission.png",
 }
 
 COURSE2025_FILES = {
-    "lecture_01/img/ising-lattice.svg": "lecture_03/slide/img/2D_ising_model_on_lattice.svg",
-    "lecture_01/img/cn-yang.jpg": "lecture_03/slide/img/cny.png",
-    "lecture_01/img/jim-gray-4th-paradigm.png": "lecture_03/slide/img/500px-JimGray4thParadigm.png",
-    "lecture_01/img/segregation-chicago.jpg": "lecture_03/slide/img/seg_chicago.jpg",
+    "lecture_03/img/ising-lattice.svg": "lecture_03/slide/img/2D_ising_model_on_lattice.svg",
+    "lecture_03/img/cn-yang.jpg": "lecture_03/slide/img/cny.png",
+    "lecture_03/img/jim-gray-4th-paradigm.png": "lecture_03/slide/img/500px-JimGray4thParadigm.png",
+    "lecture_03/img/segregation-chicago.jpg": "lecture_03/slide/img/seg_chicago.jpg",
 }
 
 # members inside the pptx zips
 PPTX2024_FILES = {
-    "lecture_01/img/longhouse-valley-a.png": "ppt/media/image7.png",
-    "lecture_01/img/longhouse-valley-b.png": "ppt/media/image8.png",
-    "lecture_01/img/lim2007-map.jpg": "ppt/media/image12.png",
-    "lecture_01/img/liu2007-chans.jpg": "ppt/media/image17.png",
+    "lecture_03/img/longhouse-valley-a.png": "ppt/media/image7.png",
+    "lecture_03/img/longhouse-valley-b.png": "ppt/media/image8.png",
+    "lecture_03/img/lim2007-map.jpg": "ppt/media/image12.png",
+    "lecture_03/img/liu2007-chans.jpg": "ppt/media/image17.png",
 }
 PPTX2025_FILES = {
-    "lecture_01/img/seara2025.jpeg": "ppt/media/image-18-1.jpeg",
+    "lecture_03/img/seara2025.jpeg": "ppt/media/image-18-1.jpeg",
 }
 
 

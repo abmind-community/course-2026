@@ -1,5 +1,5 @@
 ---
-title: "Lecture 01: classroom game kit"
+title: "Lecture 03: classroom game kit"
 subtitle: "Facilitator notes and printable cards"
 format:
   html:

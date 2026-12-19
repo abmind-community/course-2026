@@ -2,7 +2,7 @@
 # Preset: Chinese version of index-45.qmd (modules from sections/zh/). Module minutes: README.md.
 # To make another length: copy this file and delete include lines (the agenda follows).
 title: "为什么需要多主体模型？"
-subtitle: "ABMind 2026 · 第 1 讲 · 从微观规则到宏观格局"
+subtitle: "ABMind 2026 · 第 3 讲 · 从微观规则到宏观格局"
 # `lang` stays en (from _metadata.yml) so references read "et al.": pandoc runs
 # citeproc after all filters, from the same `lang` that sets <html lang>.
 # The page language is therefore set by the header script below.
