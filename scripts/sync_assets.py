@@ -2,7 +2,7 @@
 
 Sources
 -------
-- The py4abm book: chapter 1-2 figures, diagrams, GIFs, and its .bib files.
+- The py4abm book: chapter 1, 2 and 4 figures, diagrams, GIFs, and its .bib files.
 - The 2025 course repo (``abmind-community/course-2025``, lecture 03 images).
 - Old PowerPoint decks from 2024/2025 (selected research figures only).
 

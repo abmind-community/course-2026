@@ -1,5 +1,5 @@
 ---
-# Preset: "用 ABM 做研究设计" (~41 min, Chinese). New modules are sections/zh/d*_*.qmd;
+# Preset: "用 ABM 做研究设计" (~45 min, Chinese). New modules are sections/zh/d*_*.qmd;
 # module minutes are in README.md. The agenda follows the included section dividers.
 title: "用 ABM 做研究设计"
 subtitle: "ABMind 2026 · 从研究问题到模型设计"

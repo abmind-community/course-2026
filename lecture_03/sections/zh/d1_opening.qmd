@@ -63,7 +63,7 @@ ABM 论文受到质疑，常见原因是这几个环节之间不一致，例如�
 :::
 
 ::: {.source}
-第一行来自 py4abm 第 2 章 §From Problem to Model；后两行改写自两项案例研究的研究问题。
+第一行来自 py4abm 第 2 章 §From Problem to Model；后两行改写自两项案例研究的研究问题（@song2026generational；@songunderreview，审稿中）。
 :::
 
 ::: {.notes}

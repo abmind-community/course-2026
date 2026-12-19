@@ -61,7 +61,7 @@ A：@song2026generational；B：@songunderreview（审稿中）。
 | | 目的 | 用来检验的格局 |
 |---|---|---|
 | **案例 A** | 检验代际遗忘（H1）与集体记忆错觉（H2）哪个足以产生档案中的代际偏差 | Kendall's τ 随重新标准化窗口的单峰；峰落在 20–40 年 |
-| **案例 B** | 量化 1998 年配额制度变革对灌溉取水结构、效率和地下水依赖的净效应 | 各省地表水取水记录（NSE）；历史上超配额的省份；地下水抽取的统计数据 |
+| **案例 B** | 量化 1998 年配额制度变革对灌溉取水结构、效率和地下水依赖的净效应 | 各省地表水取水记录（NSE）；历史上超配额的省份；观测的地下水位下降趋势 |
 
 : {.compact}
 
@@ -70,13 +70,13 @@ A：@song2026generational；B：@songunderreview（审稿中）。
 :::
 
 ::: {.source}
-ODD 要素 1 “Purpose and patterns” [@grimm2020odd]；py4abm 第 2 章 §ODD Protocol。两项研究都在补充材料中提供了完整的 ODD+D [@muller2013describing]。
+A：@song2026generational；B：@songunderreview（审稿中）。ODD 要素 1 “Purpose and patterns” [@grimm2020odd]；py4abm 第 2 章 §ODD Protocol。两项研究都在补充材料中提供了完整的 ODD+D [@muller2013describing]。
 :::
 
 ::: {.notes}
 ODD 2020 版把第一个要素改名为“目的与格局”：不仅写模型是干什么的，还要写用哪些观测格局来判断它。这一项概括了研究设计的主要内容。
 
-上一讲的作业是写 ODD 简版；今天的作业把重点放在这一格上，并把它和研究设计连起来。
+《为什么需要多主体模型？》一讲的作业是写 ODD 简版；今天的作业把重点放在这一格上，并把它和研究设计连起来。
 
 两篇论文的补充材料里都有完整的 ODD+D 协议，可以当作范本。
 :::

@@ -68,7 +68,7 @@ Section dividers only need `## Title {.section-slide}`; `filters/section-slide.l
 
 Asset paths such as `/assets/...` are root-relative. Open the decks through `quarto preview` or another web server, not by double-clicking the HTML file.
 
-Speaker notes are on every slide (press `S`). The chalkboard is on `C`.
+Speaker notes are on every content slide (press `S`). The chalkboard is on `C`.
 
 ## Assets
 
@@ -81,7 +81,7 @@ Speaker notes are on every slide (press `S`). The chalkboard is on `C`.
 The case-study figures of the research-design deck are not produced by the sync script:
 
 - `img/song2026-fig5.png` is cropped, unmodified, from the published PDF of Song et al. 2026 (*Nature Communications* 17:11327, CC BY 4.0).
-- `img/song2026-sbs-h1h2.png` and `img/song2026-robustness.png` are cropped from the author's Stanford talk (2026-12-04) on that paper.
+- `img/song2026-sbs-h1h2.png` is cropped from the author's Stanford talk (2026-12-04) on that paper; `img/song2026-robustness.png` joins the left and right parts of one slide of that talk, unmodified.
 - `img/wq-r2-validation.png` (Fig. 2 a–c) and `img/wq-r2-results.png` (Fig. 3) are cropped or downscaled, unmodified, from the figures of the water-quota R2 manuscript (2026-11-23). `img/wq-framework.png` and `img/wq-flowchart-zh.png` come from the author's R2 slide deck (2026-11-20). The paper is under review, and the slides say so. All case-B numbers on the slides follow the R2 manuscript.
 
 The copied files are committed, so the decks build without those sources.
@@ -97,4 +97,4 @@ uv run --with pillow python scripts/sync_assets.py --book ../py4abm \
 
 - `references/01_why_abm.bib` and `references/02_abm_elements.bib` are synced from py4abm by the script above; fix them in the book, not here.
 - `references/history.bib` adds the history, showcase and game references (DOIs checked against Crossref).
-- `references/design.bib` holds the two case studies of the research-design deck (case A's DOI checked against Crossref; case B is a manuscript under review).
+- `references/design.bib` holds the references of the research-design deck: the two case studies (case A's DOI checked against Crossref; case B is a manuscript under review, title and authors from the R2 manuscript) and Song et al. 2024 (*Journal of Hydrology*, checked against Crossref), cited for case B's causal-inference evidence.
