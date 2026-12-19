@@ -1,0 +1,189 @@
+<!--
+Module 03 · Four hallmarks of complex systems   [CORE]
+Source: py4abm Ch.1 §The Four Hallmarks of Complex Systems (sec-complexity-features)
+Game 2 (03b), if included, follows this module and revisits the Feedback slide.
+-->
+
+## Four hallmarks of complex systems {.section-slide}
+
+## Why is a one-rule model so hard?
+
+::: {.lead}
+Individuals differ, interactions are local, feedbacks intertwine, and the whole exceeds the sum of its parts.
+:::
+
+:::: {.columns}
+::: {.column width="25%"}
+### Heterogeneity
+No two individuals are alike
+:::
+::: {.column width="25%"}
+### Local interaction
+All politics is local
+:::
+::: {.column width="25%"}
+### Feedback
+Actions beget reactions
+:::
+::: {.column width="25%"}
+### Emergence
+The whole exceeds the sum of its parts
+:::
+::::
+
+::: {.notes}
+How cities grow, how epidemics spread, how cooperation emerges, how markets crash: none of them is produced by a "representative individual" acting in a "uniform environment" in "isolation".
+
+We take the four hallmarks one at a time, each with an everyday analogy and a research example.
+:::
+
+## Heterogeneity: the "average person" is a fiction
+
+:::: {.columns}
+::: {.column width="38%"}
+**Everyday:** a class averages 75 points. Who needs tutoring? The average cannot tell you.
+
+**Research:** for COVID-19, about **10%** of infected people may have caused **80%** of secondary infections [@endo2020estimating].
+
+Two diseases with the **same $R_0$** can behave very differently [@lloydsmith2005superspreading].
+:::
+::: {.column width="62%"}
+![](img/fig-avg-lie.png){width="100%" fig-alt="Uniform vs skewed R0: none of 60 uniform epidemics fizzle, about 1 in 4 skewed ones do"}
+
+::: {.source}
+Same mean $R_0 = 2.5$. Uniform: 0 of 60 epidemics fizzle out. Skewed: about 1 in 4 never take off. Figure: py4abm Ch.1
+:::
+:::
+::::
+
+::: {.notes}
+$R_0$ is the average number of people one infected person infects. The average hides a lot.
+
+If infectiousness is concentrated in a few superspreaders, many outbreaks die out by chance, while the ones that survive can be explosive. The mean curve hides that split.
+
+The book's line: when your model contains only a "representative agent", you have already decided what you cannot see.
+:::
+
+## Local interaction: who meets whom matters
+
+:::: {.columns}
+::: {.column width="35%"}
+**Everyday:** you don't feel safe because "the national vaccination rate is 80%". You care about *your* office, *your* child's school.
+
+**Research:** the same spreading process on different networks [@watts1998collective]:
+
+- lattice: slow, wave-like
+- small world: much faster
+- random: close to well-mixed
+:::
+::: {.column width="65%"}
+![](img/fig-network-race.png){width="100%" fig-alt="Spreading on lattice, small-world and random networks"}
+
+::: {.source}
+Half the population reached in **5 steps** on the random network and **19 steps** on the lattice. Figure: py4abm Ch.1
+:::
+:::
+::::
+
+::: {.notes}
+The classic "well-mixed" assumption (everyone equally likely to meet everyone) overestimates spreading speed whenever real contacts are clustered.
+
+Same process, same infection probability. Only the contact structure differs.
+:::
+
+## Feedback: a small push can do nothing, or everything
+
+:::: {.columns}
+::: {.column width="45%"}
+**Bank run:** fear → withdrawals → cash dwindles → more panic → more withdrawals
+
+- Below a **threshold**, the rumour fades.
+- Above it, the bank fails.
+- There is almost nothing in between.
+
+Lakes, coral reefs and forests show the same shape: gradual cause, sudden effect [@scheffer2001catastrophic].
+:::
+::: {.column width="55%"}
+![](img/fig-tipping.png){width="100%" fig-alt="Fold bifurcation with hysteresis: tipping point"}
+
+::: {.source}
+Just past the tipping point, a small push moves the state from about 0.2 to about 0.8. Figure: py4abm Ch.1
+:::
+:::
+::::
+
+::: {.notes}
+Feedback means individuals change their environment and the changed environment changes their behaviour in return. This creates thresholds, path dependence, and abrupt transitions.
+
+Linear models assume "double the input, double the output". With feedback, the same small nudge can do nothing or everything, depending on which side of the threshold you are on.
+
+Note the hysteresis loop: once the system has tipped, going back to the old parameter value does not bring the old state back.
+
+[Game 2 (module 03b), if included, comes right after this module and replays this tipping shape in the room.]
+:::
+
+## Emergence: three rules make a flock
+
+:::: {.columns}
+::: {.column width="40%"}
+Boids [@reynolds1987flocks]: each bird follows three local rules.
+
+1. **Alignment**: steer towards neighbours' average heading
+2. **Cohesion**: steer towards neighbours' average position
+3. **Separation**: steer away from neighbours that are too close
+
+No rule mentions a flock.
+:::
+::: {.column width="60%"}
+![](img/boids.gif){height="720px" fig-alt="Animated Boids flocking"}
+
+::: {.source}
+110 boids settle into one coherent flock, with no leader and no global plan.
+:::
+:::
+::::
+
+::: {.notes}
+Everyday analogy: a single ant has no idea what the nest looks like, yet thousands of ants build it.
+
+Ask the class: which rule would you remove to break the flock? (Remove cohesion: the flock disperses. Remove separation: everyone collapses into one point.)
+:::
+
+## Emergence ≠ magic
+
+:::: {.columns}
+::: {.column width="50%"}
+### Generating
+Simulate the flock from three rules: **seconds**.
+
+Simulate the Schelling city: **seconds**.
+:::
+::: {.column width="50%"}
+### Deducing
+Compute the flock's trajectory by hand: practically impossible.
+
+Prove Schelling's segregation: **decades**, for special cases.
+:::
+::::
+
+::: {.lead}
+ABM does the generating.
+:::
+
+::: {.notes}
+Calling a pattern emergent does not mean it is mysterious or unpredictable in principle. It separates two routes from rules to pattern: generating it and deducing it.
+:::
+
+## The hallmarks rarely come alone
+
+- **Heterogeneity alone** → microsimulation (project each individual separately)
+- **Local interaction with fixed rules** → cellular automata
+- **Hallmarks co-occurring** → ABM territory
+
+::: {.lead}
+ABM earns its place when several hallmarks **co-occur**.
+:::
+
+::: {.notes}
+No single hallmark on its own demands ABM. When they co-occur, as they do in many social and ecological systems, traditional methods begin to struggle. The next module turns this into a decision tree.
+:::

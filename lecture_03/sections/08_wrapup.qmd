@@ -1,0 +1,57 @@
+<!--
+Module 08 · Wrap-up                              [CORE]
+Source: py4abm Ch.1 summary, Ch.2 summary
+-->
+
+## Wrap-up {.section-slide agenda=": takeaways and what comes next"}
+
+## Five things to take home
+
+1. **Emergence**: macro patterns that no individual rule contains, and that are hard to deduce without simulation.
+2. **ABM grows patterns** from agents' rules: *"If you didn't grow it, you didn't explain it."*
+3. **Four hallmarks**: heterogeneity, local interaction, feedback, emergence. ABM earns its place when they **co-occur**.
+4. **Four elements**: agent, environment, rules (you design) and emergence (you observe).
+5. **Workflow and ODD**: sharpen the question, write the conceptual model and ODD *before* coding.
+
+::: {.notes}
+If students remember only one thing: we grow macro patterns from micro rules, and we use ABM when individuals differ, interact locally and feed back on their world.
+:::
+
+## Tools: where we go next
+
+:::: {.columns}
+::: {.column width="50%"}
+### NetLogo
+- easy start, huge model library
+- great for exploring and teaching
+:::
+::: {.column width="50%"}
+### Mesa (Python)
+- the whole scientific Python ecosystem
+- version control, testing, reproducible research
+- **what this course uses** [@terhoeven2025mesa]
+:::
+::::
+
+::: {.lead}
+Next lecture: build the Schelling model in Mesa (py4abm Ch. 3–4).
+:::
+
+::: {.notes}
+Both tools are good. Many people explore in NetLogo and do research in Python. This course uses Mesa because research code should be testable, version-controlled and connected to data analysis.
+
+Before next week: install the Python environment (book chapter 0, "Environment").
+:::
+
+## Homework
+
+::: {.game .homework}
+1. **Read** py4abm Chapters 1–2.
+2. **Pick a phenomenon you care about** (from your research or daily life).
+3. Run it through the **four-question decision tree**: is ABM the right tool?
+4. If yes, write a **one-page ODD-lite**: purpose, agents and their state, environment, rules, expected emergent patterns.
+:::
+
+::: {.notes}
+We will use some of these ODD-lites as examples later in the course. Encourage people to also write down why ABM might *not* be needed.
+:::

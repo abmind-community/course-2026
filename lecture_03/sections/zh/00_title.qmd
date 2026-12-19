@@ -1,0 +1,28 @@
+## 今天的路线
+
+<!--
+模块 00 · 议程（中文）                [核心]
+标题页来自 index-45-zh.qmd 的 front matter。
+议程列表由 filters/agenda.lua 根据实际包含的章节分隔页自动生成。
+-->
+
+:::: {.columns}
+::: {.column .agenda width="60%"}
+::: {#agenda}
+:::
+:::
+
+::: {.column width="40%"}
+![](img/schelling.gif){height="620px" fig-alt="网格上逐步形成的 Schelling 隔离"}
+
+::: {.source}
+内容基于《Python for Agent-Based Modeling》（py4abm）第 1、2 章
+:::
+:::
+::::
+
+::: {.notes}
+欢迎大家。今天不需要编程，也不需要数学基础。我们会看几段动画（较长的版本里还有课堂小游戏），最后带走一种思考复杂系统的方式。
+
+整体结构对应我们教材 py4abm 的第 1、2 章。下节课开始用 Mesa 写代码。
+:::

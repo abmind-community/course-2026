@@ -1,0 +1,55 @@
+<!--
+Module 01b · Game 1: "Be a Schelling agent"      [OPTIONAL]
+Placed between 01a (the problem) and 01c (the simulation).
+Materials: two colours of paper (orange / teal), ~1 card per student;
+           keep ~20% of seats empty. See handout/game_cards.qmd.
+Fallback (online / fixed lecture hall): Parable of the Polygons, https://ncase.me/polygons/
+-->
+
+## Game 1: Be a Schelling agent
+
+::: {.game}
+1. Take a card: **orange** or **teal**. Sit anywhere, leaving some seats empty.
+2. Look at your **neighbours**: the occupied seats around you (front, back, sides, diagonals).
+3. **Your only rule:** *if fewer than 1 in 3 of your neighbours share your colour, move to an empty seat.*
+4. We play in rounds of 30 seconds, until nobody wants to move.
+:::
+
+::: {.ask}
+Nobody here asks for a single-colour neighbourhood. Being a local minority is fine.
+:::
+
+::: {.notes}
+Hand out cards before this slide, roughly half and half. Ask people to sit in a mixed way at first.
+
+Emphasise how *mild* the rule is: you are happy even if two thirds of your neighbours are different from you.
+
+Run 3–4 rounds. Ask "unhappy" people to stand up first, then move simultaneously. Stop after about 6 minutes, even if not fully settled.
+
+Fallback when people cannot move (lecture hall or online): open Parable of the Polygons (ncase.me/polygons) and drag the shapes together with the class.
+:::
+
+## What happened?
+
+::: {.ask}
+Did anyone *want* to live in a single-colour block?
+:::
+
+. . .
+
+::: {.lead}
+Look around the room.
+:::
+
+::: {.incremental}
+- Each preference was mild, well below a majority.
+- Each move was local: you only looked at your own neighbours.
+- Yet the room sorted itself into blocks.
+:::
+
+::: {.notes}
+Let students describe the pattern before you name it. Common observations: clusters by colour, people at the boundaries keep moving, the empty seats end up along the boundaries.
+
+Ask: "Who planned this?" Nobody did.
+:::
+

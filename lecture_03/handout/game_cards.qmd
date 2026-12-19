@@ -1,0 +1,83 @@
+---
+title: "Lecture 03: classroom game kit"
+subtitle: "Facilitator notes and printable cards"
+format:
+  html:
+    toc: true
+    page-layout: article
+---
+
+## Game 1: Be a Schelling agent (module 01b, ~8 min of play)
+
+**Goal:** students feel emergence before they see it. Mild local preferences produce strong segregation that nobody planned.
+
+**Materials**
+
+- One card per student: half **orange**, half **teal**. Coloured paper, sticky notes or a full-screen colour on a phone all work.
+- About 20% of the seats left empty, spread around the room.
+
+**Rules (read aloud)**
+
+1. Sit anywhere, mixed. Hold your card so your neighbours can see it.
+2. Your neighbours are the occupied seats directly around you: front, back, sides, diagonals (up to 8).
+3. If **fewer than 1 in 3** of your neighbours share your colour, you are unhappy: stand up.
+4. When the facilitator says "move", all standing people move to any empty seat.
+5. Repeat until nobody stands (usually 3–5 rounds; stop at about 6 minutes).
+
+**Debrief questions**
+
+- Did anyone *want* a single-colour block? (No.)
+- Where did the boundaries form? Who kept moving?
+- Who planned this pattern? (Nobody: it **emerged**.)
+
+**Fallback (fixed seating, very large hall or online):** play *Parable of the Polygons* together, <https://ncase.me/polygons/>.
+
+## Game 2: Stand up if enough others do (module 03b, ~6 min)
+
+**Goal:** show feedback and the role of heterogeneity. Changing one threshold changes the collective outcome [Granovetter, 1978].
+
+**Materials**
+
+- Cards numbered **0, 1, 2, …, N−1** for N students (print the table below and cut).
+- One extra card showing **2** for round 2.
+
+**Round 1**
+
+1. Shuffle and hand out cards face down. Students look at their own number only.
+2. Rule: *stand up as soon as at least that many people are already standing; once up, stay up.*
+3. Expected result: the "0" stands, which triggers "1", then "2", and so on. The whole room ends up standing.
+
+**Round 2**
+
+1. Everyone sits. Quietly swap the card "1" for the extra "2".
+2. Same rule. Expected result: only the "0" stands, and the cascade dies immediately.
+
+**Debrief**
+
+- The crowds in rounds 1 and 2 are almost identical, yet a journalist would call one "radical" and the other "calm".
+- Link to the bank run and the tipping-point figure: each person who acts lowers the bar for the next.
+
+## Printable threshold cards
+
+```{=html}
+<style>
+.cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.cards div { border: 1px dashed #999; height: 90px; display: flex;
+             align-items: center; justify-content: center;
+             font: 700 40px/1 Arial, sans-serif; color: #006c66; }
+@media print { .cards div { break-inside: avoid; } }
+</style>
+<div class="cards">
+<div>0</div><div>1</div><div>2</div><div>3</div><div>4</div>
+<div>5</div><div>6</div><div>7</div><div>8</div><div>9</div>
+<div>10</div><div>11</div><div>12</div><div>13</div><div>14</div>
+<div>15</div><div>16</div><div>17</div><div>18</div><div>19</div>
+<div>20</div><div>21</div><div>22</div><div>23</div><div>24</div>
+<div>25</div><div>26</div><div>27</div><div>28</div><div>29</div>
+<div>30</div><div>31</div><div>32</div><div>33</div><div>34</div>
+<div>35</div><div>36</div><div>37</div><div>38</div><div>39</div>
+<div style="color:#e07a1f">2</div>
+</div>
+```
+
+Print only as many cards as you have students (0 to N−1), plus the orange "2" for round 2.

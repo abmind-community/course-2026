@@ -1,0 +1,129 @@
+<!--
+Module 04 · When (not) to use ABM          [CORE]
+Source: py4abm Ch.1 §Capability Boundaries, §Five Canonical Problem Types, §Role of ABM
+-->
+
+## When (not) to use ABM {.section-slide}
+
+## Each method answers a different question
+
+| | Differential equations | Statistics / ML | Game theory | ABM |
+|---|---|---|---|---|
+| **Heterogeneity** | representative agent or compartments | data-driven, no mechanism | few player types | every agent has its own attributes |
+| **Local interaction** | continuous field or network approximations | spatial regression, no process | a few strategy types | grid, network, GIS |
+| **Feedback** | exogenous parameters | does not model behaviour | rational equilibrium | endogenous decision rules |
+| **Tractability** | ✅ closed form | ✅ statistical tests | ✅ equilibrium analysis | ⚠️ usually simulation only |
+| **Core question** | *What is the dynamic trend?* | *What patterns are in the data?* | *What is the rational equilibrium?* | *If individuals act this way, what happens to the system?* |
+
+: {.compact}
+
+::: {.lead}
+The methods are partners rather than rivals.
+:::
+
+::: {.notes}
+A statistical model can supply an ABM's inputs, and an equation can check an ABM's limiting behaviour.
+
+Each method has a natural home. ABM fills the gap when heterogeneity, local interaction and feedback occur together and the pattern has to be grown, and when you want to ask *why* and *what if*.
+:::
+
+## Where the equation stops seeing
+
+![](img/fig-ode-vs-abm.png){width="80%" fig-alt="SIR ODE vs network ABM at low and high clustering"}
+
+- With loose clustering, the agent model roughly tracks the SIR equation.
+- As clustering rises, the epidemic **slows, flattens and pulls away** from the smooth curve [@rahmandad2008heterogeneity].
+
+::: {.notes}
+The SIR equation assumes everybody mixes with everybody. Real social networks are clustered.
+
+Equations can be extended (network epidemic theory is a mature field), but even careful comparisons find that equation and agent models can differ on speed, peak and total burden, and respond differently to the same policy.
+
+The boundary of a method lies where its blind spot begins to matter.
+:::
+
+## A decision tree: four questions, in order
+
+```
+1. Heterogeneity: do differences between individuals change the answer?
+├─ No  → System dynamics / differential equations
+└─ Yes → 2. Local interaction: do individuals interact with particular others?
+         ├─ No  → Microsimulation
+         └─ Yes → 3. Feedback: does behaviour respond to conditions agents create?
+                  ├─ No  → Cellular automata / network diffusion
+                  └─ Yes → 4. Emergence: must the pattern be grown?
+                           ├─ No  → Try an analytical model first
+                           └─ Yes → ABM ✅
+```
+
+::: {.lead}
+⚠️ Use the simplest adequate method.
+:::
+
+::: {.notes}
+The four hallmarks become four questions.
+
+ABM's flexibility is both a strength and a risk: the more flexible the model, the easier it is to overfit and the harder it is to validate. Use ABM only when the complexity is genuinely necessary.
+
+Quick exercise: ask students to run their own research topic through these four questions in 30 seconds.
+:::
+
+## When ABM is *not* the right tool
+
+| Situation | Why ABM is overkill | Better alternative |
+|---|---|---|
+| Individual differences don't matter | ABM's core advantage is unused | ODE / system dynamics |
+| You only need a predicted value, not a mechanism | Statistics/ML is more efficient | Regression / ML |
+| Data so scarce you cannot specify behaviour | Garbage in, garbage out | Empirical research first |
+| A clean analytical solution exists | ABM is more flexible but less precise | Equations / optimisation |
+
+: {.compact}
+
+::: {.notes}
+Being honest about ABM's limits is part of using it well. Reviewers will ask "why ABM?", so you need a better answer than "because I can".
+:::
+
+## ABM's home turf: five problem types
+
+| Problem type | The question | What breaks without agents |
+|---|---|---|
+| **Spreading and diffusion** | Who is reached, when, how fast? | Speed is set by contact topology |
+| **Coordination and collective action** | When does cooperation survive without a central authority? | Who can observe and sanction whom |
+| **Spatial pattern formation** | What form do many local siting choices produce? | The pattern is generated, not designed |
+| **Behavioural diversity and norms** | Why does the same stimulus give opposite group outcomes? | Who interacts with whom |
+| **Institutional design and policy** | What happens when we change the *rules*? | A policy rewrites incentives (Lucas critique) |
+
+: {.compact}
+
+::: {.notes}
+Examples from the book:
+
+- Diffusion: Bass diffusion, Covasim for COVID-19 [@kerr2021covasim].
+- Collective action: Hardin's tragedy of the commons, Ostrom's self-governance, Axelrod's tournaments.
+- Spatial patterns: Schelling, Sugarscape, urban ABMs.
+- Norms: Axelrod's culture model, Törnberg on digital media polarisation.
+- Policy: Lucas critique; the EURACE model of the European economy; the UK housing ABM.
+:::
+
+## Four roles of ABM in research
+
+| Role | Core question | Example |
+|---|---|---|
+| **1. Mechanism exploration** | Can rule X produce pattern Y? → a *sufficient mechanism* | Schelling |
+| **2. Theory building** | Which hypothesis reproduces the most observed patterns? | Axelrod's Tit-for-Tat; pattern-oriented modelling [@grimm2005pattern] |
+| **3. Virtual laboratory** | Experiments too costly, slow or unethical in reality | Lockdowns, water allocation reform |
+| **4. Scenario prediction** | Policy A vs policy B? → a *scenario envelope*, not a point | "A: 2.8–3.6 m; B: 2.0–2.5 m" |
+
+: {.compact}
+
+::: {.lead}
+From qualitative exploration → quantitative decision support. Each step demands more evidence.
+:::
+
+::: {.notes}
+The roles run along a spectrum from qualitative to quantitative.
+
+Role 4 is the most demanding: it requires validated behavioural rules and evidence-based parameters. ABM is usually poor at point prediction ("tomorrow's water level is 3.2 m") but strong at scenario and threshold prediction.
+
+The cruder the rules, the more the output should be treated as exploration rather than forecast.
+:::

@@ -1,0 +1,36 @@
+project:
+  type: website
+  # Module files in lecture_*/sections/ are only pulled in via include shortcodes.
+  render:
+    - "lecture_*/index*.qmd"
+    - "lecture_*/handout/*.qmd"
+  resources:
+    - assets/**
+
+bibliography:
+  - references/01_why_abm.bib
+  - references/02_abm_elements.bib
+  - references/history.bib
+  - references/design.bib
+citations-hover: true
+
+filters:
+  - filters/section-slide.lua
+  - filters/agenda.lua
+
+format:
+  revealjs:
+    theme: [default, mpg.scss]
+    logo: /assets/crest.png        # root-relative path is safest
+    slide-number: c/t
+    footer: "Max Planck Institute of Geoanthropology | Shuang Song | ABMind 2026"
+    transition: fade
+    code-overflow: wrap
+    width: 1920
+    height: 1080
+    margin: 0.02
+    chalkboard: true
+    preview-links: auto
+    fig-align: center
+    template-partials:
+      - title-slide.html

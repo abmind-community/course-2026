@@ -1,0 +1,30 @@
+## 本讲内容
+
+<!--
+模块 d0 · 议程（研究设计讲，中文）        [核心]
+标题页来自 index-40-design-zh.qmd 的 front matter。
+议程列表由 filters/agenda.lua 根据实际包含的章节分隔页自动生成。
+-->
+
+:::: {.columns}
+::: {.column .agenda width="58%"}
+::: {#agenda}
+:::
+:::
+
+::: {.column width="42%"}
+::: {.lead}
+研究问题 → 方法选择 → 模型角色 → 模型风格 → 检验标准
+:::
+
+::: {.source}
+内容基于《Python for Agent-Based Modeling》（py4abm）第 1、2、4 章；案例来自 @song2026generational 与 @songunderreview（审稿中）。
+:::
+:::
+::::
+
+::: {.notes}
+《为什么需要多主体模型？》一讲讨论的是为什么需要 ABM。本讲讨论在决定使用 ABM 之后，如何把它设计成一项研究。
+
+右侧列出了研究设计的五个环节，本讲各节依次讨论其中的一个或几个环节。前半部分用 py4abm 中的小例子说明每个概念，后半部分用两项研究（一个启发式模型，已发表；一个仿真式模型，审稿中）把五个环节完整地走一遍。
+:::
